@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d32">
+  <meta name="description" content="Support Saripudi Vaishnavi. Scan the PhonePe QR code or use the phone number to contribute.">
+  <title>Support Vaishnavi | Saripudi Vaishnavi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#top"><span class="brand-icon">♡</span><span>SUPPORT <b>VAISHNAVI</b></span></a>
+    <a class="header-link" href="#donate">Donate <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-content">
+        <p class="eyebrow">PLEASE HELP</p>
+        <h1>Stand with<br><span>Vaishnavi.</span></h1>
+        <h2 class="telugu">సరిపూడి వైష్ణవికి మీ సహాయం అవసరం</h2>
+        <p class="intro">Vaishnavi is receiving medical care. Your contribution can support her and her family during this difficult time.</p>
+        <a class="primary-btn" href="#donate">Contribute now <span>→</span></a>
+        <p class="patient-name">సరిపూడి వైష్ణవి <span>·</span> Saripudi Vaishnavi</p>
+      </div>
+      <a class="hero-image" href="assets/patient-photo.webp" target="_blank" rel="noopener" aria-label="View patient photograph">
+        <img src="assets/patient-photo.webp" alt="Vaishnavi receiving medical care">
+      </a>
+    </section>
+
+    <section class="media-section">
+      <div class="wrap">
+        <div class="media-heading">
+          <div><p class="eyebrow">A FAMILY UPDATE</p><h2>Stay close to Vaishnavi.</h2></div>
+          <p class="media-intro">A photo and video shared by her family.</p>
+        </div>
+        <div class="media-grid">
+          <article class="media-card">
+            <div class="media-frame">
+              <img class="media-photo" src="assets/hospital-update.jpg" alt="Vaishnavi receiving care in her hospital room" loading="lazy">
+            </div>
+            <p class="media-caption">A hospital photo shared by the family</p>
+          </article>
+          <article class="media-card">
+            <div class="media-frame">
+              <video class="media-video" controls playsinline preload="metadata" poster="assets/hospital-update.jpg" aria-label="Hospital video update shared by Vaishnavi’s family">
+                <source src="assets/hospital-update.mp4" type="video/mp4">
+                Your browser does not support HTML video.
+              </video>
+            </div>
+            <p class="media-caption">Watch the video update from the family</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="report-section">
+      <div class="wrap report-heading">
+        <div><p class="eyebrow">MEDICAL DOCUMENT</p><h2>Medical report</h2></div>
+        <a class="view-report" href="assets/medical-report.webp" target="_blank" rel="noopener">Open full image ↗</a>
+      </div>
+      <div class="wrap report-image-wrap">
+        <a href="assets/medical-report.webp" target="_blank" rel="noopener" aria-label="Open full-size medical report">
+          <img src="assets/medical-report.webp" alt="Full medical report from MIMS Diagnostics for Vaishnavi">
+        </a>
+      </div>
+      <p class="wrap report-caption">MIMS Diagnostics · CT Cervical Spine report supplied by the family</p>
+    </section>
+
+    <section class="donation" id="donate">
+      <div class="wrap donation-grid">
+        <div class="donation-copy">
+          <p class="eyebrow light">YOUR HELP MATTERS</p>
+          <h2>Every contribution<br>brings hope.</h2>
+          <p class="telugu">మీకు సాధ్యమైనంత సహాయం చేయండి.</p>
+          <p class="donation-text">Scan the QR code with PhonePe or any supported UPI app.</p>
+          <div class="recipient">
+            <span class="recipient-symbol">₹</span>
+            <div><small>PAYMENT RECIPIENT</small><strong>Saripudi Kalyani</strong></div>
+          </div>
+        </div>
+        <div class="payment-card">
+          <div class="payment-brand"><span class="phonepe-mark">पे</span><b>PhonePe</b><span class="accepted">UPI PAYMENT</span></div>
+          <p class="scan-instruction">Scan &amp; pay</p>
+          <div class="qr-wrap"><img src="assets/phonepe-qr.webp" alt="PhonePe payment QR code for Saripudi Kalyani"></div>
+          <div class="number-block">
+            <small>OR PAY USING PHONE NUMBER</small>
+            <div class="number-row"><a href="tel:+918919160161">89191 60161</a><button id="copyNumber" type="button">Copy</button></div>
+            <p>Recipient: <b>Saripudi Kalyani</b></p>
+          </div>
+          <p class="verify-note">Please verify the recipient name in your UPI app before confirming payment.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="share wrap">
+      <div><h2>Can’t contribute?</h2><p>Please share this page. It can help reach someone who can.</p></div>
+      <button class="share-btn" id="shareButton" type="button">Share page <span>↗</span></button>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><span>With hope for <b>Vaishnavi</b> ♡</span><small>For medical guidance, please consult the treating doctor.</small></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
