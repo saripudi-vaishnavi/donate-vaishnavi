@@ -7,15 +7,6 @@ function showToast(message) {
   toastTimer = setTimeout(() => toast.classList.remove("show"), 2000);
 }
 
-document.getElementById("copyNumber").addEventListener("click", async () => {
-  try {
-    await navigator.clipboard.writeText("8919160161");
-    showToast("Phone number copied");
-  } catch {
-    showToast("Phone number: 8919160161");
-  }
-});
-
 document.getElementById("shareButton").addEventListener("click", async () => {
   const data = {
     title: "Support Saripudi Vaishnavi",
